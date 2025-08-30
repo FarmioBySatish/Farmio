@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    This file is used to specify which of your app's files can be extracted
+    for debugging and testing purposes (e.g., via `adb backup`).
+    The default rules here are suitable for most applications, including this one.
+    It's a security feature to prevent sensitive data from being easily extracted.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include
+            domain="sharedpref"
+            path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include
+            domain="sharedpref"
+            path="." />
+    </device-transfer>
+</data-extraction-rules>

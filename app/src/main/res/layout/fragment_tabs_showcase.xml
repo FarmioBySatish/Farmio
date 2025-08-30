@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".TabsShowcaseFragment">
+
+    <!-- Fixed Tabs Example -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fixed Tabs"
+        android:textAppearance="?attr/textAppearanceTitleLarge"
+        android:layout_marginBottom="8dp"/>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/fixed_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:tabMode="fixed"
+        app:tabGravity="fill">
+
+        <com.google.android.material.tabs.TabItem
+            android:text="Music"
+            android:icon="@drawable/ic_music_note"/>
+        <com.google.android.material.tabs.TabItem
+            android:text="Movies"
+            android:icon="@drawable/ic_movie"/>
+        <com.google.android.material.tabs.TabItem
+            android:text="Books"
+            android:icon="@drawable/ic_book"/>
+
+    </com.google.android.material.tabs.TabLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Content for Fixed Tabs"
+        android:gravity="center"
+        android:background="?attr/colorSurfaceContainer"
+        android:layout_marginBottom="24dp"/>
+
+
+    <!-- Scrollable Tabs Example -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Scrollable Tabs"
+        android:textAppearance="?attr/textAppearanceTitleLarge"
+        android:layout_marginBottom="8dp"/>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/scrollable_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:tabMode="scrollable">
+
+        <com.google.android.material.tabs.TabItem android:text="Tab 1" />
+        <com.google.android.material.tabs.TabItem android:text="Tab 2" />
+        <com.google.android.material.tabs.TabItem android:text="Tab 3" />
+        <com.google.android.material.tabs.TabItem android:text="Tab 4" />
+        <com.google.android.material.tabs.TabItem android:text="Tab 5" />
+        <com.google.android.material.tabs.TabItem android:text="Tab 6" />
+        <com.google.android.material.tabs.TabItem android:text="Tab 7" />
+        <com.google.android.material.tabs.TabItem android:text="Tab 8" />
+
+    </com.google.android.material.tabs.TabLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Content for Scrollable Tabs"
+        android:gravity="center"
+        android:background="?attr/colorSurfaceContainer"/>
+
+</LinearLayout>

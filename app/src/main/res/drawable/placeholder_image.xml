@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- A solid background color -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="?attr/colorSurfaceContainer" />
+        </shape>
+    </item>
+    <!-- The placeholder icon centered -->
+    <item
+        android:drawable="@drawable/ic_mountain"
+        android:gravity="center"
+        android:width="48dp"
+        android:height="48dp"/>
+</layer-list>

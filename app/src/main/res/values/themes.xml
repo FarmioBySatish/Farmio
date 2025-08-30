@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+    ================================================================================
+    Main App Theme (Default - Dynamic Colors)
+    - Inherits from Material 3 DayNight theme.
+    - Enables dynamic colors on supported devices (Android 12+).
+    - Uses the 'seed' color from colors.xml as the basis for the color scheme.
+    ================================================================================
+    -->
+    <style name="Theme.Material3Playground" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- This enables the Material You dynamic color engine -->
+        <item name="dynamicColorThemeOverlay">@style/ThemeOverlay.Material3.DynamicColors.DayNight</item>
+
+        <!-- Enable Motion Transitions -->
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowSharedElementEnterTransition">@transition/shared_image_transition</item>
+        <item name="android:windowSharedElementExitTransition">@transition/shared_image_transition</item>
+        <item name="android:windowEnterTransition">@android:transition/slide_right</item>
+        <item name="android:windowExitTransition">@android:transition/fade</item>
+
+        <!-- Define custom typography and shape appearances -->
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.App.DisplayLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.App.HeadlineMedium</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.App.TitleLarge</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.App.BodyLarge</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.App.LabelSmall</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.App.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.App.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.App.LargeComponent</item>
+    </style>
+
+    <!--
+    ================================================================================
+    Custom Brand Themes
+    - These themes override the dynamic colors with a fixed brand palette.
+    ================================================================================
+    -->
+    <!-- Farming Theme (Green) -->
+    <style name="Theme.Material3Playground.Farming" parent="Theme.Material3Playground">
+        <item name="dynamicColorThemeOverlay">@null</item> <!-- Disable dynamic colors -->
+        <item name="colorPrimary">@color/brand_green_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/brand_green_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+        <item name="colorSecondary">@color/brand_green_tertiary</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+
+    <!-- Finance Theme (Blue) -->
+    <style name="Theme.Material3Playground.Finance" parent="Theme.Material3Playground">
+        <item name="dynamicColorThemeOverlay">@null</item> <!-- Disable dynamic colors -->
+        <item name="colorPrimary">@color/brand_blue_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/brand_blue_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+        <item name="colorSecondary">@color/brand_blue_tertiary</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+
+    <!--
+    ================================================================================
+    Typography Styles
+    - Examples of overriding default Material 3 typography.
+    ================================================================================
+    -->
+    <style name="TextAppearance.App.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="fontFamily">sans-serif-condensed</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.App.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">sans-serif-light</item>
+    </style>
+    <style name="TextAppearance.App.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.App.BodyLarge" parent="TextAppearance.Material3.BodyLarge" />
+    <style name="TextAppearance.App.LabelSmall" parent="TextAppearance.Material3.LabelSmall" />
+
+    <!--
+    ================================================================================
+    Shape Appearance Styles
+    - Defines corner styles for components.
+    ================================================================================
+    -->
+    <style name="ShapeAppearance.App.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="ShapeAppearance.App.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeAppearance.App.LargeComponent" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

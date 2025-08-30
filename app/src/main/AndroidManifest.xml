@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.material3.playground">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Material3Playground"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".AppStructureActivity"
+            android:exported="false"
+            android:label="@string/title_app_structure"
+            android:theme="@style/Theme.Material3Playground" />
+
+        <activity
+            android:name=".InputsActivity"
+            android:exported="false"
+            android:label="@string/title_inputs"
+            android:theme="@style/Theme.Material3Playground" />
+
+        <activity
+            android:name=".SurfacesActivity"
+            android:exported="false"
+            android:label="@string/title_surfaces"
+            android:theme="@style/Theme.Material3Playground" />
+
+        <activity
+            android:name=".DataVizActivity"
+            android:exported="false"
+            android:label="@string/title_data_viz"
+            android:theme="@style/Theme.Material3Playground" />
+
+        <activity
+            android:name=".MotionActivity"
+            android:exported="false"
+            android:label="@string/title_motion"
+            android:theme="@style/Theme.Material3Playground" />
+        <activity
+            android:name=".MotionDetailActivity"
+            android:exported="false"
+            android:label="@string/title_motion"
+            android:theme="@style/Theme.Material3Playground" />
+        <activity
+            android:name=".CollapsingToolbarActivity"
+            android:exported="false"
+            android:label="Collapsing Toolbar"
+            android:theme="@style/Theme.Material3Playground" />
+
+        <activity
+            android:name=".ExperimentalActivity"
+            android:exported="false"
+            android:label="@string/title_experimental"
+            android:theme="@style/Theme.Material3Playground" />
+
+        <activity
+            android:name=".DynamicCardActivity"
+            android:exported="false"
+            android:label="Dynamic Card"
+            android:theme="@style/Theme.Material3Playground" />
+
+        <!-- I will declare other activities for showcases here as I create them -->
+
+    </application>
+
+</manifest>

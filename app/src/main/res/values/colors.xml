@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Seed color for Material You dynamic color generation -->
+    <!-- Using a nice shade of blue as the default -->
+    <color name="seed">#0060A8</color>
+
+    <!-- Custom Brand Theme Colors -->
+    <!-- Farming Theme (Green) -->
+    <color name="brand_green_seed">#386A20</color>
+    <color name="brand_green_primary">#4CAF50</color>
+    <color name="brand_green_secondary">#8BC34A</color>
+    <color name="brand_green_tertiary">#CDDC39</color>
+
+    <!-- Finance Theme (Blue) -->
+    <color name="brand_blue_seed">#0D47A1</color>
+    <color name="brand_blue_primary">#1976D2</color>
+    <color name="brand_blue_secondary">#42A5F5</color>
+    <color name="brand_blue_tertiary">#90CAF9</color>
+
+    <!-- Other common colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/coordinator_layout_surfaces"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SurfacesActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:title="@string/title_surfaces" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- ================================================================== -->
+            <!-- Cards Section -->
+            <!-- ================================================================== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cards"
+                android:textAppearance="?attr/textAppearanceTitleLarge"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Elevated Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardElevation="4dp"
+                android:layout_marginBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Elevated Card" android:padding="16dp" android:textAppearance="?attr/textAppearanceBodyLarge"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Filled Card -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.Card.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filled Card" android:padding="16dp" android:textAppearance="?attr/textAppearanceBodyLarge"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Outlined Card -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.Card.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Outlined Card" android:padding="16dp" android:textAppearance="?attr/textAppearanceBodyLarge"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Animated Expansion Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_expandable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:animateLayoutChanges="true">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="16dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Animated Card"
+                            android:textAppearance="?attr/textAppearanceTitleMedium"
+                            android:layout_centerVertical="true"
+                            android:layout_alignParentStart="true"/>
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/button_expand"
+                            style="@style/Widget.Material3.Button.TextButton.Icon"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Expand"
+                            app:icon="@drawable/ic_expand_more"
+                            android:layout_alignParentEnd="true"/>
+                    </RelativeLayout>
+                    <TextView
+                        android:id="@+id/expandable_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="16dp"
+                        android:text="@string/lorem_ipsum_medium"
+                        android:visibility="gone"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ================================================================== -->
+            <!-- Lists & Grids Section -->
+            <!-- ================================================================== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lists &amp; Grids"
+                android:layout_marginTop="32dp"
+                android:textAppearance="?attr/textAppearanceTitleLarge"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Two-line List with Avatars"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view_list"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:nestedScrollingEnabled="false"
+                tools:listitem="@layout/item_list_two_line_avatar"
+                tools:itemCount="3"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Card Grid"
+                android:layout_marginTop="24dp"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view_grid"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:nestedScrollingEnabled="false"
+                tools:listitem="@layout/item_grid_card"
+                tools:itemCount="4"/>
+
+
+            <!-- ================================================================== -->
+            <!-- Interaction Triggers Section -->
+            <!-- ================================================================== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Interaction Triggers"
+                android:layout_marginTop="32dp"
+                android:textAppearance="?attr/textAppearanceTitleLarge"
+                android:layout_marginBottom="16dp"/>
+
+            <com.google.android.material.internal.FlowLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:itemSpacing="8dp"
+                app:lineSpacing="8dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/button_alert_dialog"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Alert Dialog"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/button_confirmation_dialog"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Confirmation Dialog"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/button_modal_bottom_sheet"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Modal Bottom Sheet"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/button_snackbar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Snackbar"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/button_tooltip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Show Tooltip"/>
+
+            </com.google.android.material.internal.FlowLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Persistent Bottom Sheet Content (Included) -->
+    <include layout="@layout/bottom_sheet_persistent" />
+
+    <!-- Bottom App Bar for anchoring the FAB and triggering the persistent sheet -->
+    <com.google.android.material.bottomappbar.BottomAppBar
+        android:id="@+id/bottom_app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:fabAlignmentMode="center"
+        app:hideOnScroll="true" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_surfaces"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Show persistent bottom sheet"
+        app:srcCompat="@drawable/ic_add"
+        app:layout_anchor="@id/bottom_app_bar" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

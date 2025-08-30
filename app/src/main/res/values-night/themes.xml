@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+    ================================================================================
+    Main App Theme (Default - Dynamic Colors) - NIGHT
+    - This file is automatically used by the system when in Dark Mode.
+    - It inherits from the base theme in `values/themes.xml`.
+    - The Material 3 dynamic color engine will automatically generate a dark palette.
+    ================================================================================
+    -->
+    <style name="Theme.Material3Playground" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- This enables the Material You dynamic color engine -->
+        <item name="dynamicColorThemeOverlay">@style/ThemeOverlay.Material3.DynamicColors.DayNight</item>
+
+        <!-- Reuse the same typography and shape appearances from the light theme -->
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.App.DisplayLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.App.HeadlineMedium</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.App.TitleLarge</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.App.BodyLarge</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.App.LabelSmall</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.App.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.App.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.App.LargeComponent</item>
+    </style>
+
+    <!--
+    ================================================================================
+    Custom Brand Themes - NIGHT
+    - For a real app, you would define specific dark theme colors here.
+    - For this playground, we will inherit from the base dark theme and let Material
+      components adapt. For example, a dark green theme would be generated
+      from the colors provided in the base theme.
+    ================================================================================
+    -->
+    <style name="Theme.Material3Playground.Farming" parent="Theme.Material3Playground.Farming" />
+    <style name="Theme.Material3Playground.Finance" parent="Theme.Material3Playground.Finance" />
+
+</resources>

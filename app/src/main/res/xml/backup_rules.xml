@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    This file is used to configure which of your app's files are backed up
+    by the Android Backup Service. By default, it includes the shared preferences.
+    For this playground app, the default configuration is sufficient.
+-->
+<full-backup-content>
+    <include
+        domain="sharedpref"
+        path="." />
+</full-backup-content>

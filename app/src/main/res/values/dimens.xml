@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dimensions for the animated FAB in MotionActivity -->
+    <dimen name="fab_margin_1">68dp</dimen>
+    <dimen name="fab_margin_2">132dp</dimen>
+</resources>
